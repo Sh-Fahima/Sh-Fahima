@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Fahima Akter👋
 
-<!--
-**Sh-Fahima/Sh-Fahima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An Entry-Level Data Analyst passionate about transforming raw data into meaningful insights. I enjoy analyzing datasets, creating interactive dashboards, and solving business problems with data-driven solutions.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 What I Do
+- Analyze and clean data using Microsoft Excel
+- Query and manage databases with MySQL
+- Build interactive dashboards and reports in Power BI
+- Perform data analysis to support better decision-making
+🛠️ Skills & Tools
+Data Analysis: Microsoft Excel
+Database: MySQL
+Data Visualization: Power BI
+Core Skills: Data Cleaning, Data Transformation, Dashboard Development, Reporting
